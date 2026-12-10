@@ -1,13 +1,4 @@
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-Sitemap: https://donacgreece.github.io/Edituno/sitemap.xml
+Sitemap: https://cut.swimmingbrain.dev/sitemap.xml
